@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+   <title>www.ESSA.org</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+              background-image: url('yn.PNG');
+            background-size: cover;
+
+        }
+
+        #mut {
+          
+            width: 150px;
+            padding: 0px;
+            text-align: center;
+            height: 30px;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(20px); }
+        }
+
+        #Moon { color: skyblue; }
+#cross {
+            background-color: white;
+            width: fit-content;        
+            margin-left: 300px ;
+            margin-top: -20px;         
+            padding: 6px 10px;        
+            border-radius: 50px;      
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;             
+            align-items: center;       
+            gap: 5px;                  
+        }
+
+        #cross a {
+            text-decoration: none;
+            color: #555;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 18px;        
+            border-radius: 40px;       
+            transition: all 0.3s ease;
+            white-space: nowrap;      
+        }
+
+        #cross a:link {
+  color: skyblue;
+}
+
+/* Visited link */
+ #cross a:visited {
+  background-color: purple;
+}
+
+/* When you mouse over the link */
+ #cross a:hover {
+  color: rgb(250, 246, 246);
+  background-color:#83c9f8 ;
+}
+
+#cross a.active-link {
+    background-color: #3498db; /* The blue color from your footer */
+    color: white !important;   /* Force text to stay white */
+}
+        
+        fieldset {
+            background-color: white;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+            padding: 15px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        legend {
+             color: skyblue; 
+             font-weight: bold; 
+             font-size: 16px;
+             padding: 0 10px;
+             background-color: aliceblue; 
+             border-radius: 5px;
+        }
+
+        #box1 {
+            width: 300px;
+            height: 280px;
+            margin-top: 65px;
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        #box2 {
+            width: 300px;
+            height: 190px;
+            margin-top: -280px; 
+            border-radius: 10px;
+            margin-left: 900px;
+        }
+
+        #box3 {
+            width: 300px;
+            height: 190px;
+            margin-top: 30px;
+            border-radius: 10px;
+            margin-left: 900px;
+        }
+
+       
+
+        p {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #333;
+        }
+   footer {
+    background-color: #23394d; 
+    color: white;
+    padding: 60px 0 30px 0;
+    margin-top: 100px;
+    font-family: Arial, sans-serif;
+}
+
+
+.l1 {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+
+.l2 {
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+
+.l2 h4 {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    margin: 0 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db; 
+}
+
+.l2 p, .l6 {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #bdc3c7;
+    margin: 0;
+}
+
+
+.l3 {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    font-size: 12px;
+    color: #95a5a6;
+}
+    </style>
+</head>
+<body>
+
+    <div id="mut">
+        <h1><span id="Moon">ES</span>SA  NYA<span id="Moon">RUGU</span>NGA</h1>
+    </div>
+
+    <div id="cross">
+        <a id="a" href="index.html">Home</a>
+        <a id="b" href="about us.html">About us</a>
+        <a id="c" href="academics.html">Academics</a>
+        <a id="d" href="service.html" style="background-color: #3498db; color: white;">Services</a>
+        <a id="e" href="admission.html">Admission</a>
+        <a id="f" href="gallery.html">Gallery</a>
+        <a id="g" href="contact.html">Contact Us</a>
+        <a id="h" href="appli.html">Application Guide</a>
+    </div>
+
+    <fieldset id="box1">
+        <legend>Training</legend>
+        <p><b>Short Courses:</b> We offer intensive certificate programs in ICT, Masonry, and Culinary Arts designed for immediate employment.</p>
+        <p><b>Industrial Attachment:</b> Students are placed in top Kigali-based companies to gain real-world professional experience.</p>
+        <p><b>Workshops:</b> Regular guest lectures from industry experts to keep students updated on modern technology.</p>
+    </fieldset>
+
+    <fieldset id="box2">
+        <legend>Club & Sport</legend>
+        <p><b>Sports:</b> Football and Basketball teams competing at the provincial level. Our field offers great views of the volcanoes!</p>
+        <p><b>Clubs:</b> Join the Coding Club, Debate Society, or our Environmental Conservation group.</p>
+    </fieldset>
+
+    <fieldset id="box3">
+        <legend>Resource Center & Library</legend>
+        <p><b>E-Library:</b> 24/7 access to digital textbooks and research papers. Our physical library in Kigali city a quiet study space with over 5,000 reference books.</p>
+    </fieldset>
+
+    
+  <footer>
+    <div class="l1">
+        
+        <div class="l2">
+            <h4>ESSA Nyarugunga</h4>
+            <p>Empowering Rwanda through quality technical education and innovation in the heart of the Kigali city.</p>
+        </div>
+
+        
+        <div class="l2">
+            <h4>Quick Access</h4>
+            <div class="l6">
+                • Student Portal<br>
+                • Staff Webmail<br>
+                • Exam Results<br>
+                • Download Prospectus
+            </div>
+        </div>
+
+        
+        <div class="l2">
+            <h4>Office Hours</h4>
+            <p>
+                Mon - Fri: 8:00 AM - 5:00 PM<br>
+                Sat: 9:00 AM - 12:00 PM<br>
+                Closed on Public Holidays
+            </p>
+        </div>
+
+        
+        <div class="l3">
+            &copy; 2026 ESSA NYARUGUNGA. Developed by Yvan.
+        </div>
+    </div>
+</footer>
+</body>
+</html>
